@@ -1,3 +1,7 @@
+<img src=".github/project-cover.svg" width="100%" alt="Men’s Salon · Connect the service menu, appointments and admin desk.">
+
+[Customer app](MenSalon/msms/) · [Documentation](DOCUMENTATION.md)
+
 # Men's Salon Management System
 
 A PHP and MySQL application for browsing salon services, booking appointments and managing customer records.
