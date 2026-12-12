@@ -1,19 +1,9 @@
-=======================================================
-   MEN'S SALON MANAGEMENT SYSTEM - QUICK SETUP
-=======================================================
+Local setup
 
-Welcome to the project by Abrar Akhunji!
+1. Serve the msms directory with PHP on localhost.
+2. Create an isolated MySQL database. Review the supplied SQL and import only the schema and safe test data.
+3. Configure both database connection files under includes and admin/includes.
+4. Create a fresh local administrator with a unique password. Disable seeded accounts before testing.
+5. Open index.php to browse services.
 
-ADMIN CREDENTIALS:
-------------------
-Username: Abrar Akhunji
-Password: 123
-
-SETUP STEPS:
-------------
-1. Copy the project folder to your 'htdocs' directory.
-2. Start Apache and MySQL via XAMPP.
-3. Import 'MenSalon/SQL File/msmsdb.sql' into phpMyAdmin.
-4. Open http://localhost/men%20hair%20saloon/MenSalon/msms/ in your browser.
-
-=======================================================
+See the root README for links to the PHP entry points.
